@@ -1,4 +1,9 @@
 # WRO Future Engineers 2021 – Team Syria 🇸🇾
+<p align="center">
+  <img src="wro2021-cover.png"
+       alt="WRO Future Engineers 2021 – Team Syria, International Final"
+       width="100%">
+</p>
 
 An autonomous vehicle developed for the **World Robot Olympiad (WRO) Future Engineers 2021 International Final in Germany**, representing Syria and achieving **3rd place internationally**.
 
