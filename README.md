@@ -1,24 +1,74 @@
-Engineering materials
-====
+# WRO Future Engineers 2021 – Team Syria 🇸🇾
 
-This repository contains engineering materials of a self-driven vehicle's model participating in the WRO Future Engineers competition in the season 2021.
+An autonomous vehicle developed for the **World Robot Olympiad (WRO) Future Engineers 2021 International Final in Germany**, representing Syria and achieving **3rd place internationally**.
 
-## Content
+This project documents the engineering, hardware design, and software development of our autonomous vehicle, including computer vision, sensor integration, sensor fusion, and autonomous control.
 
-* `photos` contains 6 photos of the vehicle (from every side, from top and bottom)
-* `schemes` contains one or several schematic diagrams in form of JPEG, PNG or PDF of the electromechanical components illustrating all the elements (electronic components and motors) used in the vehicle and how they connect to each other.
-* `src` contains code of control software for all components which were programmed to participate in the competition
-* `models` is for the files for models used by 3D printers, laser cutting machines and CNC machines to produce the vehicle elements. If there is nothing to add to this location, the directory can be removed.
-* `other` is for other files which can be used to understand how to prepare the vehicle for the competition. It may include documentation how to connect to a SBC/SBM and upload files there, datasets, hardware specifications, communication protocols descriptions etc. If there is nothing to add to this location, the directory can be removed.
+## 🏆 Competition Achievement
 
-## Introduction
+- **Competition:** World Robot Olympiad – Future Engineers 2021
+- **Event:** International Final
+- **Location:** Germany
+- **Representation:** Syria 🇸🇾
+- **Achievement:** 3rd Place Internationally
 
-_This part must be filled by participants with the technical clarifications about the code: which modules the code consists of, how they are related to the electromechanical components of the vehicle, and what is the process to build/compile/upload the code to the vehicle’s controllers._
+## 📁 Repository History
 
-## How to prepare the repo based on the template
+This project was originally developed and published under my previous GitHub account.
 
-_Remove this section before the first commit to the repository_
+**Original repository:** [Ibraheem-Moalla/wro2021-fe-template](https://github.com/Ibraheem-Moalla/wro2021-fe-template)
 
-1. Clone this repo by using the `git clone` functionality.
-2. Remove `.git` directory
-3. [Initialize a new public repository on GitHub](https://github.com/new) by following instructions from "create a new repository on the command line" section (appeared after pressing "Create repository" button).
+This repository is an independently maintained copy of the original project, preserving its Git history and commit authorship.
+
+## 📂 Repository Structure
+
+| Directory | Description |
+|---|---|
+| `photos/` | Photographs of the autonomous vehicle from different angles. |
+| `schemes/` | Electrical and electromechanical diagrams illustrating the hardware architecture and component connections. |
+| `src/` | Control software and source code developed for the competition. |
+| `models/` | 3D models and manufacturing files used to produce the vehicle's mechanical components. |
+| `other/` | Additional technical documentation, hardware specifications, datasets, and supporting materials. |
+
+## ⚙️ Technical Overview
+
+The autonomous vehicle was developed around the following technologies and engineering concepts:
+
+- **Embedded Computing:** Raspberry Pi 4.
+- **Computer Vision:** Raspberry Pi Camera Module v2 and OpenCV.
+- **Perception:** Camera-based obstacle detection and distance sensing.
+- **Sensor Integration:** Fusion of information from multiple sensors.
+- **Control Systems:** PID-based autonomous steering and vehicle control.
+- **Programming:** C++ and Python.
+
+## 🔧 Hardware and Mechanical Design
+
+The vehicle integrated embedded computing, sensing, and electromechanical components into an autonomous mobile platform designed to meet the WRO Future Engineers competition requirements.
+
+Refer to the `schemes/`, `models/`, and `photos/` directories for the available engineering documentation.
+
+## 💻 Software and Autonomous Navigation
+
+The software was developed to enable the vehicle to perceive its environment and navigate the competition arena autonomously.
+
+Key areas include:
+
+- Image processing and obstacle detection using OpenCV.
+- Sensor data acquisition and integration.
+- Autonomous navigation and decision-making.
+- PID-based control algorithms.
+- Embedded software running on Raspberry Pi.
+
+## 📸 Project Gallery
+
+See the [`photos/`](photos/) directory for vehicle photographs and different views of the final robot.
+
+## 📜 Acknowledgements
+
+This project represents the collective engineering effort behind Syria's participation in the WRO Future Engineers 2021 International Final.
+
+Special thanks to everyone who contributed to the development, preparation, and competition journey.
+
+---
+
+*This repository is maintained as part of my engineering portfolio to document and preserve our WRO 2021 robotics project.*
